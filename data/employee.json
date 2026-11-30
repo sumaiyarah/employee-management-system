@@ -1,0 +1,9 @@
+[
+    {
+        "name": "somaya",
+        "employee_id": 10298,
+        "salary": 2000.0,
+        "department": "IT",
+        "bonus": 10.0
+    }
+]
