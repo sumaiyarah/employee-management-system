@@ -27,10 +27,11 @@ def check_action(user_selects,employees):
                 bonus_percentage=employee['bonus']
                 annual_salary = calculate_annual_salary(monthly_salary)
                 bonus = calculate_bonus(annual_salary, bonus_percentage)
-
+                print("\nEmployee:", employee['name'])
                 print("Annual Salary:", annual_salary)
                 print("Annual Bonus:", bonus)
         elif user_selects==4:
+            print("Thank you for using Employee Management System!")
             return False
         else:
             print("Invalid choice!")
@@ -41,8 +42,11 @@ while True:
     
     for index, option in enumerate(options, start=1):
         print(f"{index}: {option}") 
-    user_selects=int(input("Please select operation:"))
-    should_continue=check_action(user_selects,employees)
+    try:
+        user_selects=int(input("Please select operation:"))
+        should_continue=check_action(user_selects,employees)
+    except ValueError:
+        print("Please Type number option")
 
     if not should_continue:
         
